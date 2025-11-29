@@ -1,0 +1,5 @@
+{
+  "name": "Trip Planner",
+  "description": "A cute, 3D-style trip planner for organizing flights, itinerary, budget, and restaurants for a trip to Osaka, Japan.",
+  "requestFramePermissions": []
+}
